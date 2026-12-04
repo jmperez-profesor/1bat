@@ -31,7 +31,7 @@ pages:
 repo_url: https://github.com/jmperez-profesor/1bat
 edit_uri: edit/main/docs/
 gh_pages:
-  base_path: /1bat
+  base_path: /
 nav_exclude:
   - README.md
 

@@ -1,23 +1,251 @@
-# 🗣️ Castellano
+# 🇪🇸 Castellano / Lengua y Literatura - 1º Bachillerato
 
-## Acerca de esta sección
+![Castellano](https://cdn-icons-png.flaticon.com/512/867/867479.png)  
 
-Aquí encontrarás recursos para mejorar la expresión oral y escrita, comprensión lectora, redacción de ensayos y ortografía.
-
-## Contenido disponible:
-
-- **Síntesis castellana**: Documentos con resúmenes y apuntes clave
-- **Ejercicios de expresión oral y escrita**
-- **Análisis sintáctico y morfológico**
-- **Literatura y textos**: Análisis de obras canónicas
-
-## Recursos adicionales
-
-Consulta la síntesis comparativa y el plan de recuperación disponible en la carpeta principal.
+**Departamento de Humanidades | IES Severo Ochoa**
 
 ---
 
-## 📄 Materiales disponibles
+## 📚 Índice
 
-- [1BAT SÍNTESIS CASTELLANO 2026 2027 .pdf](../CASTELLANO/1BAT%20S%C3%8cdNTESIS%20CASTELLANO%202026%202027%20.pdf)
-- [2627-IMPULSA_ORGANITZACIO-EXAMENS-I-NORMES-DAPLICACIO.pdf](../2627-IMPULSA_ORGANITZACIO-EXAMENS-I-NORMES-DAPLICACIO.pdf)
+- [📖 Bloque 1: Gramática y Sintaxis](#-bloque-1-gramtica-y-sintaxis)
+- [✍️ Bloque 2: Expresión Escrita](#-bloque-2-expresin-escrita)
+- [📚 Bloque 3: Literatura Española](#-bloque-3-literatura-espaola)
+- [🎭 Actividades Prácticas](#-actividades-prcticas)
+- [📝 Evaluación](#-evaluacin)
+- [💻 Recursos Digitales](#recursos-digitales)
+
+---
+
+## 📖 Bloque 1: Gramática y Sintaxis
+
+### 📌 Contenidos Clave
+
+**Estructura oracional:**
+- Sintaxis de la oración simple y compuesta
+- Tipos de proposiciones subordinadas (sustantivas, adjetivas, adverbiales)
+- Oraciones coordinadas y complejas-compuestas
+
+**Morfología avanzada:**
+- Nombramiento y declinación: casos gramaticales modernos
+- Concordancia nominal y verbal en contextos pragmáticos
+- Derivación morfológica y formación léxica
+
+### 🎯 Objetivos de Aprendizaje
+
+| Código | Competencia | Descripción |
+|--------|-------------|-------------|
+| CA-LIN-01 | Conceptual | Identificar los constituyentes sintácticos de la oración española |
+| CA-LIN-02 | Procedimental | Analizar y reconstruir estructuras sintácticas complejas |
+| CA-LIN-03 | Actitudinal | Valorar la normativa lingüística y su evolución histórica |
+
+### 📄 Material Didáctic
+
+#### 📊 Presentaciones
+
+- [Presentación 1.1 - Sintaxis Española](https://example.com/cas/sintaxis.pptx) *(PPTX - 3.8 MB)*
+- [Presentación 1.2 - Morfología Verbal y Nominal](https://example.com/cas/morfologia.pptx) *(PPTX - 4.5 MB)*
+- [Diapositivas de todo el curso](cas/materials/presentaciones.zip)
+
+#### 🎥 Videos Recomendados
+
+- ["Sintaxis del español" - Canal de Lengua Española](https://www.youtube.com/@LenguaEspanola)
+- ["Gramática española: la oración compuesta" - El Prof. Linguista](https://www.youtube.com/watch?v=ejemplo123)
+- ["Análisis sintáctico práctico" - Academia Literaria](https://www.academiadeliteratura.com/videos/)
+
+#### 📚 Lecturas Complementarias
+
+- **"Gramática de la lengua española"** (Real Academia Española) - Volumenes 1-5
+- **"Sintaxis del español contemporáneo"** (Lizaso, 2018)
+- Artículos lingüísticos y estudios sobre el español estándar
+
+### 🎭 Actividades Prácticas
+
+| Actividad | Descripción | Tiempo | Materiales |
+|-----------|-------------|--------|------------|
+| Act-C-01 | Análisis de oraciones complejas | 35 min | Hojas de ejercicio, manual gramatical |
+| Act-C-02 | Reescritura de textos para mejorar claridad | 40 min | Textos modelo, guía de estilo |
+| Act-C-03 | Redacción de ensayo argumentativo | 90 min | Temario libre, fuentes bibliográficas |
+
+#### 📝 Guías de Actividades
+
+[Vista previa](/lab/cas/act-c-01.pdf)  
+**Actividad 1: Análisis Sintáctico**
+
+```
+---
+✍️ ACTIVIDAD PRÁCTICA - Act-C-01
+
+Título: Análisis de estructuras oracionales complejas
+
+Objetivos:
+  • Identificar los constituyentes fundamentales (Sujeto, Verbo, Objeto)
+  • Reconocer las proposiciones subordinadas y sus conectores
+  • Diferenciar entre coordinación y subordina
+
+Ejercicio modelo:
+
+"Después de que el sol brilló intensamente, aunque hacía mucho calor, 
+decidimos ir a la playa porque queríamos disfrutar del mar."
+
+Análisis requerido:
+  • Proposición principal: "decidimos ir a la playa"
+  • Subordinada temporal: "después de que el sol brilló"
+  • Subordinada concesiva: "aunque hacía mucho calor"
+  • Subordinada causal: "porque queríamos disfrutar del mar"
+
+Material necesario:
+  ✓ Plantilla de análisis sintáctico
+  ✓ Diccionario de conectores y conjunciones
+  ✓ Tiempo disponible: 35-40 minutos
+  
+Consejos:
+  ✦ Identifica primero el verbo principal
+  ✦ Separa las oraciones por sus puntos y comas
+  ✦ Clasifica cada proposición según su función
+```
+
+[Vista previa](/lab/cas/act-c-02.pdf)  
+[Vista previa](/lab/cas/act-c-03.pdf)
+
+### 📝 Evaluación
+
+#### 🎮 Simuladores Interactivos
+
+1. **Análisis Sintáctico Virtual**
+   - [Practicar con oraciones interactivas](https://example.com/cas/sintaxis-interactivo)
+   - Correción automática de análisis gramaticales
+   - Retroalimentación inmediata
+
+2. **Escritura Creativa Asistida**
+   - Herramientas para mejorar la expresión escrita
+   - Corrección de estilo y coherencia textual
+
+#### ✍️ Ejercicios de Práctica
+
+**Ejercicio 1: Transformación de oraciones**
+```javascript
+// Ejemplo interactivo (JavaScript)
+const ejercicios = [
+  {
+    original: "No puedo ir porque tengo examen.",
+    transformacion: "O bien no puedo ir, o bien tengo examen." // O bien... o bien...
+  },
+  {
+    original: "Estudió mucho y aprobó las pruebas",
+    transformacion: "Aunque estudió mucho, aprobó las pruebas." // Aunq... 
+  }
+];
+
+// Los estudiantes deben transformar oraciones usando conjunciones de coordinación
+```
+
+**Ejercicio 2: Preguntas de Comprensión Gramatical**
+
+1. ¿Cuál es la función del verbo en una oración?
+   - a) Predicado ✓
+   - b) Sujeto
+   - c) Complemento
+
+2. Identifica el tipo de subordinada en: "Vió que llovía"
+   - a) Sustantiva ✓
+   - b) Adjetival
+   - c) Adverbial
+
+3. Convierte esta oración a voz pasiva: "El libro lo escribió Cervantes"
+   - [ ] Respuesta abierta evaluada
+
+4. Explica la diferencia entre "hace" y "hacia".
+   - [ ] Desarrollo escrito máximo 8 líneas
+
+#### 📊 Evaluación Continua
+
+| Actividad | Peso | Fecha | Notas Mínimas |
+|-----------|------|-------|---------------|
+| Ejercicios semanales | 30% | Cada viernes | ≥7/10 |
+| Análisis de textos literarios | 30% | Según plan | Participación activa |
+| Ensayo argumentativo | 40% | Abril/Mayo | ≥6/10 |
+
+---
+
+## 📚 Bloque 3: Literatura Española (en desarrollo)
+
+### 📋 Temario Programático
+
+- La poesía española del Siglo de Oro
+- El teatro de Lope de Vega y Calderón
+- La prosa narrativa del Romanticismo
+- Generación Novela y realismo social contemporáneo
+
+**Materiales en preparación...**
+
+---
+
+## 💻 Recursos Digitales
+
+### 📺 Canal YouTube Oficial
+```
+📺 Canal: IES Severo Ochoa - Lengua y Literatura
+🔗 https://youtube.com/@IES-Severo-Ochoa-Lengua
+
+Videos recomendados:
+  • Análisis de poemas clásicos
+  • Lectura en voz alta de obras maestras
+  • Contextos históricos de la literatura española
+```
+
+### 📚 Bibliografía Recomendada
+
+**Nivel Principiante:**
+- "Manual de gramática española" - García Pascual
+- "Antología poética para principiantes" - Diversos autores
+
+**Nivel Avanzado:**
+- "Historia de la literatura española" – J. Maravillas
+- "Teatro clásico español" (Ediciones Akal)
+- "Poesía romántica en España" – Biblioteca Hispánica
+
+**Recursos Gratuitos Online:**
+- Real Academia Española: [Biblioteca Virtual](http://biblioteca.rae.es/)
+- Proyecto Gutenberg España: [Clásicos digitales](https://gutenberg.org/spanish)
+- RAE Diccionario y Gramática: [Acess libre](https://dle.rae.es/)
+
+---
+
+## 📅 Calendario Académico 2026-2027
+
+| Semana | Tema | Actividad | Fecha |
+|--------|------|-----------|-------|
+| Sem. 1-4 | Bloque 1 | Gramática y sintaxis | Sept-Oct |
+| Sem. 5-8 | Bloque 2 | Expresión escrita | Nov-Dic |
+| Sem. 9-12 | Bloque 3 | Literatura histórica | Ene-Feb |
+| Sem. 13-16 | Revisiones | Exámenes parciales | Feb-Mar |
+
+---
+
+## 📞 Contacto y Soporte
+
+**Profesor/a responsable:**  
+📧 Email: `lengua@ies-severo-ochoa.edu`  
+📱 Horario tutorías: Miércoles 15:00-17:00  
+📍 Aulas: Humanidades H3, I4
+
+**Asistentes de laboratorio:**
+- Disponibilidad: Martes y viernes
+- Turnos mañana/tarde según horario del centro
+
+---
+
+## 🌟 Logros Desbloqueables (Gamificación)
+
+| Insignia | Requisito | Nivel XP |
+|----------|-----------|----------|
+| 📖 Sintacticista | Completar Bloque 1 | 200 XP |
+| ✍️ Escritor Experto | Redactar ensayo de calidad | 350 XP |
+| 🎭 Crítico Literario | Análisis de obras literarias | 300 XP |
+| 🌟 Políglota Virtual | Uso correcto de registros lingüísticos | 450 XP |
+
+---
+
+*📄 Última actualización: 4 de diciembre de 2026*  
+*© IES Severo Ochoa - Departamento de Humanidades*

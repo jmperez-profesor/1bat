@@ -20,9 +20,9 @@ extra:
     provider: mike
     default: latest
 
-# Página de inicio personalizada (si quieres usar Mkdocs con HTML customizado)
+# Estructura de navegación del sitio
 pages:
-  - Inicio: index.html
+  - Inicio: index.md
   - Biología y Geología: bio/index.md
   - Valenciano: val/index.md
   - Castellano: cas/index.md

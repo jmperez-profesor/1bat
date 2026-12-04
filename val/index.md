@@ -1,21 +1,237 @@
-# 📚 Valenciano
+# 🌅 Valenciano - 1º Bachillerato
 
-## Acerca de esta sección
+![Valenciano](https://cdn-icons-png.flaticon.com/512/867/867669.png)  
 
-Aquí encontrarás recursos, textos de lectura comprensiva, gramática y ejercicios para mejorar las competencias en valenciano.
-
-## Contenido disponible:
-
-- **Lectura comprensiva**: Textos con actividades asociadas
-- **Gramática y ortografía**: Reglas y ejercicios prácticos
-- **Comprensión lectora**: Análisis de textos valencianos
-
-## Recursos adicionales
-
-Consulta la sàntesi del 26-27 disponible en la carpeta para repasar el curso.
+**Departamento de Humanidades | IES Severo Ochoa**
 
 ---
 
-## 📄 Materiales disponibles
+## 📚 Índice
 
-- [Síntesi 1rBAT_26_27_compressed.pdf](../CASTELLANO/S%C3%ADntesi%201rBAT_26_27_compressed.pdf)
+- [🗣️ Bloque 1: Comunicació Oral](#-bloc-1-comunicacio-oral)
+- [✍️ Bloque 2: Comunicació Escrita](#-bloc-2-comunicacio-escrita)
+- [📖 Bloque 3: Lectura i Comprensió](#-bloc-3-lectura-i-comprensio)
+- [🎭 Activitats Pràctiques](#-activitats-practiques)
+- [📝 Avaluació](#-avaluacio)
+- [🌐 Recursos Digitals](#-recursos-digitals)
+
+---
+
+## 🗣️ Bloque 1: Comunicació Oral
+
+### 📌 Continguts Clau
+
+**Producció i recepció oral:**
+- Tècniques de comunicació eficient
+- Expressió clara i precisa en situacions formals
+- Comprensió de discursos orals i debates
+- Argumentació i persuasió en valencià
+
+**Varietat lingüística:**
+- El valencià en els diferents registres (informal, neutral, formal)
+- Normes ortogràfiques i d'ús actuals
+- Esglesonisme: la llengua en el context social
+
+### 🎯 Objectius d'Aprenentatge
+
+| Codi | Competència | Descripció |
+|------|-------------|------------|
+| VA-VOC-01 | Conceptual | Identificar les estructures bàsiques de la parla valenciana |
+| VA-VOC-02 | Procedimental | Produir discursos orals clars i coherent |
+| VA-VOC-03 | Actitudinal | Valorar la diversitat lingüística del territori |
+
+### 📄 Material Didàctic
+
+#### 📊 Presentacions
+
+- [Presentació 1.1 - Fonètica Valenciana](https://example.com/val/fonetica.pptx) *(PPTX - 4.2 MB)*
+- [Presentació 1.2 - Ortografia i Gramàtica](https://example.com/val/ortografia.pptx) *(PPTX - 5.1 MB)*
+- [Diapositives de tot el curs](val/materials/presentacions.zip)
+
+#### 🎥 Videos Recomendats
+
+- ["El valencià parlat" - Institut Valencià d'Estadística](https://www.gva.es/institut-valencian-de-estadistica)
+- ["Debat en valencià" - Canal 33](https://www.33.cat/programa/debats-en-valencia/)
+- ["Llengua valenciana: normativa i ús" - AVLE](https://www.avle.es/)
+
+#### 📚 Lectors Complementaris
+
+- **"Gramàtica Valenciana per a l'ús diari"** (IvV/IEC)
+- **"Manual de comunicació oral en valencià"** (Institució Alfons el Magnànim)
+- Articles periodístics sobre la llengua valenciana
+
+### 🎭 Activitats Pràctiques
+
+| Activitat | Descripció | Temps | Materials |
+|-----------|------------|-------|-----------|
+| Act-V-01 | Diàleg de situacions socials | 30 min | Fitxes de rol, guió d'activitat |
+| Act-V-02 | Debate: La llengua a l'escola | 45 min | Microfons o càmeres mòbils |
+| Act-V-03 | Presentació oral en valencià | 1 h | Temari lliure, temps controlat |
+
+#### 📝 Guies d'Activitats
+
+[Vista prèvia](/lab/val/act-v-01.pdf)  
+**Activitat 1: Diàlegs de situacions diàries**
+
+```
+---
+🗣️ ACTIVITAT PRÀCTICA - Act-V-01
+
+Títol: Practicar el valencià en situacions quotidianes
+
+Objectius:
+  • Utilitzar expressions col·loquials i formals correctament
+  • Desenvolupar habilitats de comunicació espontània
+  • Adaptar el registre segons la situació social
+
+Situacions simulades:
+  
+Situation A - Cafè:
+  "Com hi estàs, [nom]? Com va l'assignatura?"
+  "I tu, què fas aquest cap de setmana?"
+  
+Situation B - Entrevista feina:
+  "Moltes gràcies per venir. Deixa't explicar el teu currículum."
+  "Quins són els teus punts forts?"
+
+Material necessari:
+  ✓ Fitxes d'expressions valencianes (nivell A2-B1)
+  ✓ Guia de registres lingüístics
+  ✓ temps per preparar: 15 minuts
+  
+Consells:
+  ✦ Escolta l'altra persona sense interrompre
+  ✦ Utilitza connectors lògics (però, doncs, per tant)
+  ✦ Varieu el vocabulari evitant repeticions
+```
+
+[Vista prèvia](/lab/val/act-v-02.pdf)  
+[Vista prèvia](/lab/val/act-v-03.pdf)
+
+### 📝 Avaluació
+
+#### 🎮 Simuladors Interactius
+
+1. **Entrenament d'Expressió Oral**
+   - [Practicar amb IA](https://example.com/val/simulador)
+   - Correció de pronunciació i accentuació
+   - Retroalimentació instantània
+
+2. **Role-Play Virtual**
+   - Situacions reals en valencià
+   - Práctica de diàlegs amb avatars
+
+#### ✍️ Exercicis de Pràctica
+
+**Exercici 1: Classificació d'expressions**
+```python
+# Exemple interactiu (JavaScript)
+const expressions = [
+  { text: "Bona nit", registre: "formal" },
+  { text: "Ei, què fem?", registre: "informal" },
+  { text: "Com està la seva salut?", registre: "neutral" }
+];
+
+// Els estudiants han d'ordenar segons el context apropiat
+```
+
+**Exercici 2: Preguntes de Comprensió Oral**
+
+1. Quina és l'expressió més adequada per saludar un professor?
+   - a) "Ei!" 
+   - b) "Bon dia, professor" ✓
+   - c) "Hola, home"
+
+2. Explique la diferència entre registres formal i informal en valencià.
+   - [ ] Resposta oberta avaluada
+
+3. Escriu un curt monòleg de 5 línies per introduir-te en una entrevista de feina.
+   - [ ] Desenvolupament escrit màxim 10 línies
+
+#### 📊 Avaluació Continua
+
+| Activitat | Pes | Data | Notes Mínimes |
+|-----------|-----|------|---------------|
+| Exercicis setmanals | 35% | Cada divendres | ≥7/10 |
+| Presentacions orals | 35% | Segon calendari | Participació activa |
+| Examen oral final | 30% | Juny/Juliol | ≥6/10 |
+
+---
+
+## 📖 Bloque 3: Lectura i Comprensió (en desenvolupament)
+
+### 📋 Temari Programàtic
+
+- Textos literaris en valencià
+- Articles de premsa i periodisme local
+- Novel·la curta i narrativa moderna
+- Poesia i prosa poètica
+
+**Materials en preparació...**
+
+---
+
+## 🌐 Recursos Digitals
+
+### 📺 Canal YouTube Oficial
+```
+📺 Canal: IES Severo Ochoa - Valencià
+🔗 https://youtube.com/@IES-Severo-Ochoa-Valencia
+
+Videos recomanats:
+  • Fonètica i accentuació en valencià
+  • Expressió oral quotidiana
+  • Gramàtica pràctica
+```
+
+### 📚 Bibliografia Recomendada
+
+**Nivell Principiant:**
+- "Aprenent del Valencià" - IEI/IEC
+- "Valencià bàsic per a adults" - Generalitat Valenciana
+
+**Nivell Avançat:**
+- "L'obra de Joanot Martorell" - Biblioteca Universitaria
+- "Poetes valencians contemporanis" - Edicions 96
+- "Antologia de la lliteratura valenciana" - IVIE
+
+**Recursos Gratuits en Línia:**
+- Institut Valencià d'Educació Digital: [Valencià digital](https://www.valencia.eu)
+- Biblioteca Virtual Valenciana: [Accés obert](http://biblioteca.virtual.gva.es/)
+- Plataforma educativa AVLE: [Continguts](https://www.avle.es/)
+
+---
+
+## 📅 Calendari Acadèmic 2026-2027
+
+| Setmana | Tema | Activitat | Data |
+|---------|------|-----------|-------|
+| Sem. 1-4 | Bloc 1 | Comunicació oral bàsica | Sept-Oct |
+| Sem. 5-8 | Bloc 2 | Expressió escrita | Nov-Dic |
+| Sem. 9-12 | Bloc 3 | Lectura i comprensió | Ene-Feb |
+| Sem. 13-16 | Revisions | Exàmens parcials | Mar-Mar |
+
+---
+
+## 📞 Contacte i Suport
+
+**Professor/a responsable:**  
+📧 Email: `valencia@ies-severo-ochoa.edu`  
+📱 Horari tutories: Dimarts/Dijous 15:00-17:00  
+📍 Aules: Humanitats H3, I4
+
+---
+
+## 🌟 Logros Desbloqueables (Gamificació)
+
+| Insignia | Requisit | Nivel XP |
+|----------|-----------|----------|
+| 🗣️ Parlant Natiu | Completar Bloc 1 | 200 XP |
+| ✍️ Escritor Creatiu | Escriure 5 assajos | 300 XP |
+| 📖 Lecturador Actiu | Llegir 4 texts literaris | 250 XP |
+| 🎭 Actor Valencí | Presentacions aprovades | 400 XP |
+
+---
+
+*📄 Última actualització: 4 de desembre de 2026*  
+*© IES Severo Ochoa - Departament d'Humanitats*

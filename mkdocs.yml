@@ -28,8 +28,10 @@ pages:
   - Castellano: cas/index.md
 
 # Configuración del repositorio para GitHub Pages
-repo_url: https://github.com/jmperez-profesor/1bat-docs
+repo_url: https://github.com/jmperez-profesor/1bat
 edit_uri: edit/main/docs/
+gh_pages:
+  base_path: /1bat
 nav_exclude:
   - README.md
 

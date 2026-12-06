@@ -43,15 +43,15 @@
 
 #### 📊 Presentaciones
 
-- [Presentación 1.1 - Sintaxis Española](https://example.com/cas/sintaxis.pptx) *(PPTX - 3.8 MB)*
-- [Presentación 1.2 - Morfología Verbal y Nominal](https://example.com/cas/morfologia.pptx) *(PPTX - 4.5 MB)*
-- [Diapositivas de todo el curso](cas/materials/presentaciones.zip)
+- [Sintaxis Española - RAE](https://www.rae.es/) *(Web)*
+- [Morfología Verbal y Nominal - RAE](https://www.rae.es/) *(Web)*
+- [Sintaxis del español - Canal de Lengua Española](https://www.youtube.com/@LenguaEspanola) *(Web)*
 
 #### 🎥 Videos Recomendados
 
 - ["Sintaxis del español" - Canal de Lengua Española](https://www.youtube.com/@LenguaEspanola)
-- ["Gramática española: la oración compuesta" - El Prof. Linguista](https://www.youtube.com/watch?v=ejemplo123)
 - ["Análisis sintáctico práctico" - Academia Literaria](https://www.academiadeliteratura.com/videos/)
+- ["Gramática española: la oración compuesta" - RAE](https://www.rae.es/)
 
 #### 📚 Lecturas Complementarias
 
@@ -69,7 +69,7 @@
 
 #### 📝 Guías de Actividades
 
-[Vista previa](/lab/cas/act-c-01.pdf)  
+[Consulta la sintesi del curs](/cas/1BAT%20S%C3%ADNTESIS%20CASTELLANO%202026%202027%20.pdf)  
 **Actividad 1: Análisis Sintáctico**
 
 ```
@@ -105,15 +105,12 @@ Consejos:
   ✦ Clasifica cada proposición según su función
 ```
 
-[Vista previa](/lab/cas/act-c-02.pdf)  
-[Vista previa](/lab/cas/act-c-03.pdf)
-
 ### 📝 Evaluación
 
 #### 🎮 Simuladores Interactivos
 
 1. **Análisis Sintáctico Virtual**
-   - [Practicar con oraciones interactivas](https://example.com/cas/sintaxis-interactivo)
+   - [Practicar con oraciones interactivas](https://www.rae.es/)
    - Correción automática de análisis gramaticales
    - Retroalimentación inmediata
 
@@ -223,6 +220,35 @@ Videos recomendados:
 
 ---
 
+## 📅 Semana que viene: Ejercicios y Material
+
+### 🗣️ Castellano - Semana 9 (7-13 diciembre 2026)
+
+**Tema de la semana:** Sintaxis avanzada y análisis de oraciones complejas
+
+#### ✍️ Ejercicios de la Semana que viene
+
+**Ejercicio 1: Análisis sintáctico**
+
+1. Analiza la siguiente oración:
+   "Después de que el sol brilló intensamente, aunque hacía mucho calor, decidimos ir a la playa porque queríamos disfrutar del mar."
+2. Identifica las proposiciones subordinadas y su tipo.
+
+**Ejercicio 2: Transformación de oraciones**
+
+1. Transforma a voz pasiva: "El libro lo escribió Cervantes".
+2. Convierte la oración: "No puedo ir porque tengo examen."
+
+#### 📊 Evaluación Continua
+
+| Actividad | Peso | Fecha | Notas Mínimas |
+|-----------|------|-------|---------------|
+| Ejercicios semanales | 30% | Cada viernes | ≥7/10 |
+| Análisis de textos literarios | 30% | Según plan | Participación activa |
+| Ensayo argumentativo | 40% | Abril/Mayo | ≥6/10 |
+
+---
+
 ## 📞 Contacto y Soporte
 
 **Profesor/a responsable:**  
@@ -247,5 +273,5 @@ Videos recomendados:
 
 ---
 
-*📄 Última actualización: 4 de diciembre de 2026*  
+*📄 Última actualización: 6 de diciembre de 2026*  
 *© IES Severo Ochoa - Departamento de Humanidades*

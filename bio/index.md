@@ -41,10 +41,12 @@
 
 ### 📄 Material Didáctico
 
-#### 📊 Presentaciones
-- [Lecture 1.1 - Introducción a la Biología](https://example.com/bio/lecture1.pdf) *(PDF - 2.3 MB)*
-- [Lecture 1.2 - Métodos Científicos](https://example.com/bio/lecture2.pdf) *(PDF - 1.8 MB)*
-- [Diapositivas completas del curso](bio/materials/presentaciones.zip)
+#### 📊 Presentaciones y Recursos
+
+- [Fundamentos de Fisiologia Vegetal](/bio/fundamentos-basicos-fisiologia-vegetal.pdf) *(PDF)*
+- [Introduccion a la Biologia - Khan Academy](https://www.khanacademy.org/science/biology/intro-to-biology) *(Web)*
+- [El Metodo Cientifico - TED-Ed](https://ed.ted.com/lessons/the-scientific-method/) *(Video)*
+- [Diapositivas del curso - Crash Course Biology](https://www.youtube.com/watch?v=8Y29pP8k4Uo) *(Video)*
 
 #### 🎥 Videos Recomendados
 - ["¿Qué es la biología?" - Khan Academy](https://www.khanacademy.org/science/biology/intro-to-biology)
@@ -66,7 +68,7 @@
 
 #### 📝 Guías de Laboratorio
 
-[Vista previa](/lab/bio/exp-001.pdf)  
+[Fundamentos de Fisiologia Vegetal](/bio/fundamentos-basicos-fisiologia-vegetal.pdf)  
 **Experimento 1: Observación Microscópica**
 
 ```
@@ -103,9 +105,6 @@ Precauciones:
   ⚠ Evitar bollladuras del cubreobjetos
   ⚠ No tocar las lentes del microscopio
 ```
-
-[Vista previa](/lab/bio/exp-002.pdf)  
-[Vista previa](/lab/bio/exp-003.pdf)
 
 ### 📝 Ejercicios y Evaluación
 
@@ -188,9 +187,8 @@ const organismos = [
 ## 🔬 Experimentos Prácticos (en desarrollo)
 
 **Laboratorios disponibles:**
-- [Experimentos de genética](/lab/bio/genetica/)
-- [Química de proteínas](/lab/bio/quimica-proteinas/)
-- [Ecología local](/lab/bio/ecologia-local/)
+- Los laboratorios estarán disponibles próximamente
+- Consulta las guías de laboratorio publicadas en esta sección cuando estén listas
 
 ---
 
@@ -235,6 +233,35 @@ Videos recomendados:
 
 ---
 
+## 📅 Semana que viene: Ejercicios y Material
+
+### 🧬 Bio - Semana 9 (7-13 diciembre 2026)
+
+**Tema de la semana:** Citología avanzada - Membrana celular y transporte
+
+#### ✍️ Ejercicios de la Semana que viene
+
+**Ejercicio 1: Membrana celular y transporte**
+
+1. ¿Cómo difiere la membrana plasmática de la pared celular en su función de transporte?
+2. Explica el proceso de endocitosis y exocitosis con tus palabras.
+3. Dibuja y etiqueta los componentes de la membrana celular.
+
+**Ejercicio 2: Fisiología vegetal**
+
+1. ¿Qué es la fisiología vegetal?
+2. Explica brevemente el proceso de la fotosíntesis.
+
+#### 📊 Evaluación Continua
+
+| Actividad | Peso | Fecha | Notas Mínimas |
+|-----------|------|-------|---------------|
+| Ejercicios semanales | 30% | Cada domingo | ≥7/10 |
+| Laboratorios prácticos | 30% | Según plan | Presencia requerida |
+| Examen parcial | 40% | Febrero/Mayo | ≥6/10 |
+
+---
+
 ## 📞 Contacto y Soporte
 
 **Profesor/a responsable:**  
@@ -259,5 +286,5 @@ Videos recomendados:
 
 ---
 
-*📄 Última actualización: 4 de diciembre de 2026*  
+*📄 Última actualización: 6 de diciembre de 2026*  
 *© IES Severo Ochoa - Departamento de Ciencias*

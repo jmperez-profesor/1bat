@@ -10,7 +10,7 @@
 
 - [🗣️ Bloque 1: Comunicació Oral](#-bloc-1-comunicacio-oral)
 - [✍️ Bloque 2: Comunicació Escrita](#-bloc-2-comunicacio-escrita)
-- [📖 Bloque 3: Lectura i Comprensió](#-bloc-3-lectura-i-comprensio)
+- [📖 Bloque 3: Lectura i Comprensió](#-bloc-3-lectura-i-comprensió)
 - [🎭 Activitats Pràctiques](#-activitats-practiques)
 - [📝 Avaluació](#-avaluacio)
 - [🌐 Recursos Digitals](#-recursos-digitals)
@@ -44,9 +44,9 @@
 
 #### 📊 Presentacions
 
-- [Presentació 1.1 - Fonètica Valenciana](https://example.com/val/fonetica.pptx) *(PPTX - 4.2 MB)*
-- [Presentació 1.2 - Ortografia i Gramàtica](https://example.com/val/ortografia.pptx) *(PPTX - 5.1 MB)*
-- [Diapositives de tot el curs](val/materials/presentacions.zip)
+- [Fonètica Valenciana - IVE](https://www.gva.es/institut-valencian-de-estadistica) *(Web)*
+- [Ortografia i Gramàtica - AVLE](https://www.avle.es/) *(Web)*
+- [Fons i debates sobre el valencià - Canal 33](https://www.33.cat/programa/debats-en-valencia/) *(Web)*
 
 #### 🎥 Videos Recomendats
 
@@ -70,7 +70,7 @@
 
 #### 📝 Guies d'Activitats
 
-[Vista prèvia](/lab/val/act-v-01.pdf)  
+[Consulta el document de sintesi del curs](/val/S%C3%ADntesi%201rBAT_26_27_compressed.pdf)  
 **Activitat 1: Diàlegs de situacions diàries**
 
 ```
@@ -105,25 +105,25 @@ Consells:
   ✦ Varieu el vocabulari evitant repeticions
 ```
 
-[Vista prèvia](/lab/val/act-v-02.pdf)  
-[Vista prèvia](/lab/val/act-v-03.pdf)
+[Consulta el document de sintesi del curs](/val/S%C3%ADntesi%201rBAT_26_27_compressed.pdf)
 
 ### 📝 Avaluació
 
 #### 🎮 Simuladors Interactius
 
 1. **Entrenament d'Expressió Oral**
-   - [Practicar amb IA](https://example.com/val/simulador)
+   - [Practicar amb paraules i expressions](https://www.avle.es/)
    - Correció de pronunciació i accentuació
    - Retroalimentació instantània
 
 2. **Role-Play Virtual**
    - Situacions reals en valencià
-   - Práctica de diàlegs amb avatars
+   - Pràctica de diàlegs amb avatars
 
 #### ✍️ Exercicis de Pràctica
 
 **Exercici 1: Classificació d'expressions**
+
 ```python
 # Exemple interactiu (JavaScript)
 const expressions = [
@@ -213,6 +213,36 @@ Videos recomanats:
 
 ---
 
+## 📅 Setmana que ve: Exercicis i Material
+
+### 🗣️ Valencià - Setmana 9 (7-13 desembre 2026)
+
+**Tema de la setmana:** Comunicació oral i registres lingüístics
+
+#### ✍️ Exercicis de la setmana que ve
+
+**Exercici 1: Registres lingüístics**
+
+1. Identifica el registre (formal/informal) adequat per a cada situació:
+   - Salutar a un professor: ______
+   - Parlar amb un amic: ______
+   - Escriure un correu formal: ______
+
+**Exercici 2: Diàlegs de situacions**
+
+1. Practica un diàleg de 6 frases en una situació social (cafè, entrevista...).
+2. Gràbia un monòleg de 5 línies per a una presentació oral.
+
+#### 📊 Avaluació Continua
+
+| Activitat | Pes | Data | Notes Mínimes |
+|-----------|-----|------|---------------|
+| Exercicis setmanals | 35% | Cada divendres | ≥7/10 |
+| Presentacions orals | 35% | Segon calendari | Participació activa |
+| Examen oral final | 30% | Juny/Juliol | ≥6/10 |
+
+---
+
 ## 📞 Contacte i Suport
 
 **Professor/a responsable:**  
@@ -233,5 +263,5 @@ Videos recomanats:
 
 ---
 
-*📄 Última actualització: 4 de desembre de 2026*  
+*📄 Última actualització: 6 de desembre de 2026*  
 *© IES Severo Ochoa - Departament d'Humanitats*

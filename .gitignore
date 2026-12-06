@@ -27,9 +27,8 @@ yarn-error.log*
 .env
 .env.local
 
-# Archivos de Mkdocs (opcional - solo si generas con mkdocs build)
-site/*
-!site/index.html
+# Archivos de Mkdocs (build local - no subir a git)
+site/
 
 # Archivos temporales
 tmp/

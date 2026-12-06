@@ -1,6 +1,6 @@
 site_name: 1º Bachillerato - IES Severo Ochoa
 site_description: Materiales educativos del alumnado de primer año de bachillerato
-site_url: https://jmperez-profesor.github.io/
+site_url: https://jmperez-profesor.github.io/1bat/
 
 # Configurar el tema básico
 theme:
@@ -14,14 +14,14 @@ theme:
 # Plantillas y estilos extra
 extra:
   social:
-    - icon: fontawesome/solid/github
-      link: https://github.com/jmperez-profesor/1bat-docs
+    - icon: fontawesome/brands/github
+      link: https://github.com/jmperez-profesor/1bat
   version:
     provider: mike
     default: latest
 
 # Estructura de navegación del sitio
-pages:
+nav:
   - Inicio: index.md
   - Biología y Geología: bio/index.md
   - Valenciano: val/index.md
@@ -29,12 +29,7 @@ pages:
 
 # Configuración del repositorio para GitHub Pages
 repo_url: https://github.com/jmperez-profesor/1bat
-edit_uri: edit/main/docs/
-gh_pages:
-  base_path: /
-nav_exclude:
-  - README.md
-
+edit_uri: edit/main/
 markdown_extensions:
   - toc:
       permalink: true

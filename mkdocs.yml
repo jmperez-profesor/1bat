@@ -1,0 +1,52 @@
+site_name: 1º Bachillerato - IES Severo Ochoa
+site_description: Materiales educativos del alumnado de primer año de bachillerato
+site_url: https://jmperez-profesor.github.io/1bat/
+
+# Configurar el tema básico
+theme:
+  name: material
+  features:
+    - navigation
+    - navigation.tabs
+    - toc
+    - content.code.highlight
+
+# Plantillas y estilos extra
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/jmperez-profesor/1bat
+  version:
+    provider: mike
+    default: latest
+
+# Estructura de navegación del sitio
+nav:
+  - Inicio: index.md
+  - Biología y Geología: bio/index.md
+  - Valenciano: val/index.md
+  - Castellano:
+    - Índice: cas/index.md
+    - Bloque 2 — Expresión Escrita:
+      - Índice: cas/bloque2-expresion/index.md
+      - Ensayo académico: cas/bloque2-expresion/ensayo-academico.md
+      - Microrelato: cas/bloque2-expresion/microrelato.md
+      - Carta formal: cas/bloque2-expresion/carta-formal.md
+      - Debate escrito: cas/bloque2-expresion/debate-escrito.md
+    - Bloque 3 — Literatura Española:
+      - Índice: cas/bloque3-literatura/index.md
+      - Siglo de Oro: cas/bloque3-literatura/siglo-oro.md
+      - Generación del 27: cas/bloque3-literatura/generacion-27.md
+      - Ensayo comparativo: cas/bloque3-literatura/ensayo-comparativo.md
+
+# Configuración del repositorio para GitHub Pages
+repo_url: https://github.com/jmperez-profesor/1bat
+edit_uri: edit/main/
+markdown_extensions:
+  - toc:
+      permalink: true
+  - pymdownx.highlight
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - attr_list
+  - md_in_html

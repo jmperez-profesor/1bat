@@ -8,9 +8,13 @@
 
 ## 📚 Índice
 
-- [📖 Bloque 1: Gramática y Sintaxis](#-bloque-1-gramtica-y-sintaxis)
-- [✍️ Bloque 2: Expresión Escrita](#-bloque-2-expresin-escrita)
-- [📚 Bloque 3: Literatura Española](#-bloque-3-literatura-espaola)
+- [Bloque 1: Gramática y Sintaxis](#-bloque-1-gramtica-y-sintaxis)
+- [Bloque 2: Expresión Escrita](#-bloque-2-expresin-escrita)
+  - [Ensayo académico](#ensayo-acadmico)
+  - [Microrelato](#microrelato)
+  - [Carta formal](#carta-formal)
+  - [Debate escrito](#debate-escrito)
+- [Bloque 3: Literatura Española](#-bloque-3-literatura-espaola)
 - [🎭 Actividades Prácticas](#-actividades-prcticas)
 - [📝 Evaluación](#-evaluacin)
 - [💻 Recursos Digitales](#recursos-digitales)
@@ -165,16 +169,25 @@ const ejercicios = [
 
 ---
 
-## 📚 Bloque 3: Literatura Española (en desarrollo)
+## ✍️ Bloque 2: Expresión Escrita
 
-### 📋 Temario Programático
+Índice de actividades:
+- [📄 Índice general del Bloque 2](/cas/bloque2-expresion/)
+- [📝 Ensayo académico](/cas/bloque2-expresion/ensayo-academico/)
+- [🎭 Microrelato](/cas/bloque2-expresion/microrelato/)
+- [✉️ Carta formal](/cas/bloque2-expresion/carta-formal/)
+- [⚔️ Debate escrito (modelo ACEP)](/cas/bloque2-expresion/debate-escrito/)
 
-- La poesía española del Siglo de Oro
-- El teatro de Lope de Vega y Calderón
-- La prosa narrativa del Romanticismo
-- Generación Novela y realismo social contemporáneo
+---
 
-**Materiales en preparación...**
+## 📚 Bloque 3: Literatura Española
+
+Índice de contenidos:
+- [📄 Índice general del Bloque 3](/cas/bloque3-literatura/)
+- [☀️ El Siglo de Oro](/cas/bloque3-literatura/siglo-oro/)
+- [✒️ Generación del 27](/cas/bloque3-literatura/generacion-27/)
+- [📊 Ensayo comparativo (literatura)](/cas/bloque3-literatura/ensayo-comparativo/)
+
 
 ---
 

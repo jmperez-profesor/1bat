@@ -25,7 +25,19 @@ nav:
   - Inicio: index.md
   - Biología y Geología: bio/index.md
   - Valenciano: val/index.md
-  - Castellano: cas/index.md
+  - Castellano:
+    - Índice: cas/index.md
+    - Bloque 2 — Expresión Escrita:
+      - Índice: cas/bloque2-expresion/index.md
+      - Ensayo académico: cas/bloque2-expresion/ensayo-academico.md
+      - Microrelato: cas/bloque2-expresion/microrelato.md
+      - Carta formal: cas/bloque2-expresion/carta-formal.md
+      - Debate escrito: cas/bloque2-expresion/debate-escrito.md
+    - Bloque 3 — Literatura Española:
+      - Índice: cas/bloque3-literatura/index.md
+      - Siglo de Oro: cas/bloque3-literatura/siglo-oro.md
+      - Generación del 27: cas/bloque3-literatura/generacion-27.md
+      - Ensayo comparativo: cas/bloque3-literatura/ensayo-comparativo.md
 
 # Configuración del repositorio para GitHub Pages
 repo_url: https://github.com/jmperez-profesor/1bat
